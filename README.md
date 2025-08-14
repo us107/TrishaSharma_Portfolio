@@ -1,2 +1,2 @@
-# TrishaSharma_Portfolio
-A responsive portfolio website built with HTML, CSS, and JavaScript to showcase projects, skills, and experience. Features interactive elements, smooth navigation, and a mobile-first design, offering a clean, engaging platform to present professional achievements and contact details.
+# MyPortfolio
+Personal portfolio website showcasing my projects, skills, and experience. Built with HTML, CSS and JavaScript. Includes interactive sections for projects, about me, contact form, and social links. Deployed on Vercel.
